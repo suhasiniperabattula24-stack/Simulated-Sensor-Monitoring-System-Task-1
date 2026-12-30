@@ -1,4 +1,4 @@
-# Simulated Sensor Monitoring System
+# Simulated Sensor Monitoring System Task-1
 
 ## Project Overview
 The **Simulated Sensor Monitoring System** is a Python-based data analysis project developed as part of the **SWYNEX Embedded Systems Internship – Task 01**.
